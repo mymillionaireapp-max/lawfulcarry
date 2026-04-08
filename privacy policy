@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LawfulCarry Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f4ef;
+        --card: #ffffff;
+        --text: #1f2937;
+        --muted: #5b6472;
+        --border: #e5e7eb;
+        --accent: #b45309;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        background: linear-gradient(180deg, #f6f4ef 0%, #f8fafc 100%);
+        color: var(--text);
+      }
+
+      .wrap {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 32px 20px 56px;
+      }
+
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 28px;
+        margin-bottom: 20px;
+      }
+
+      .eyebrow {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 12px;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 36px;
+        line-height: 1.1;
+      }
+
+      .lede {
+        margin: 0;
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.6;
+      }
+
+      .meta {
+        margin-top: 16px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      .section {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 22px;
+        margin-bottom: 16px;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 20px;
+      }
+
+      p,
+      li {
+        color: var(--muted);
+        font-size: 15px;
+        line-height: 1.7;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+
+      .notice {
+        border-left: 4px solid var(--accent);
+        padding-left: 14px;
+      }
+
+      .footer {
+        margin-top: 18px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      code {
+        background: #f3f4f6;
+        border-radius: 6px;
+        padding: 2px 6px;
+        font-size: 0.95em;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <div class="eyebrow">LawfulCarry</div>
+        <h1>Privacy Policy</h1>
+        <p class="lede">
+          LawfulCarry is designed to keep your carry profile and trip-planning workflow on your
+          device. This Privacy Policy explains how the current release handles personal data,
+          location permissions, notifications, and local storage.
+        </p>
+        <p class="meta"><strong>Effective date:</strong> April 8, 2026</p>
+      </section>
+
+      <section class="section">
+        <h2>1. Information We Store</h2>
+        <p>
+          LawfulCarry stores your carry profile, saved firearms, trip plans, alert preferences, and
+          local trial-access state on your device.
+        </p>
+        <p>
+          If you allow notifications, the app also stores the local settings needed to send trip
+          and border alerts on that device.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>2. Location Data</h2>
+        <p>
+          If you grant location access, LawfulCarry uses your location to determine your current
+          state, monitor trip progress, and detect approaching or crossed state borders.
+        </p>
+        <p>
+          Background location is used only to support active trip tracking and related border alerts
+          when you choose to run a trip with GPS enabled.
+        </p>
+        <p>
+          In the current release, LawfulCarry is designed around on-device processing and does not
+          upload location history to a LawfulCarry server.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>3. Notifications</h2>
+        <p>
+          If you allow notifications, LawfulCarry can send local device alerts for border
+          crossings, approaching states, and active-trip events.
+        </p>
+        <p>
+          Notification content is generated from your local profile, trip plan, and the app's
+          bundled state-law dataset.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>4. Data Sharing and Remote Services</h2>
+        <p>
+          The current release does not include a LawfulCarry account backend, cloud sync, or remote
+          analytics pipeline.
+        </p>
+        <p>LawfulCarry does not sell personal information in the current release.</p>
+      </section>
+
+      <section class="section">
+        <h2>5. Your Choices</h2>
+        <ul>
+          <li>You can deny location access and continue using the app without GPS-based trip tracking.</li>
+          <li>You can deny notifications and continue using the app without device alerts.</li>
+          <li>You can edit or remove local profile and trip data from within the app experience.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>6. Legal Guidance Disclaimer</h2>
+        <p>
+          LawfulCarry provides educational summaries and workflow support. It does not replace
+          official statutes, law-enforcement guidance, or advice from a licensed attorney.
+        </p>
+        <p>
+          You remain responsible for verifying current laws, permit validity, and transport
+          requirements before travel.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>7. Changes to This Policy</h2>
+        <p>
+          LawfulCarry may update this Privacy Policy as features change. If future releases add
+          cloud accounts, subscriptions, analytics, or remote support tools, this policy should be
+          updated before those features are released.
+        </p>
+      </section>
+
+      <section class="section notice">
+        <h2>8. Contact</h2>
+        <p>
+          Before publishing this page, replace the placeholder below with your real support contact
+          and hosted-app details.
+        </p>
+        <p><strong>Support email:</strong> <code>replace-with-your-support-email@example.com</code></p>
+        <p><strong>Website:</strong> <code>replace-with-your-public-site-url</code></p>
+      </section>
+
+      <p class="footer">
+        This file is intended to be hosted at a public URL for Google Play and other store review
+        requirements.
+      </p>
+    </main>
+  </body>
+</html>
